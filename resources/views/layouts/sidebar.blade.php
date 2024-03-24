@@ -99,7 +99,7 @@
             @endif
         </ul>
         <div class="copyright">
-            <p class="fs-12">BY : ALEXLANKA</p>
+            <!-- <p class="fs-12">BY : ALEXLANKA</p> -->
         </div>
     </div>
 </div>
