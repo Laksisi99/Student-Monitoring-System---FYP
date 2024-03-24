@@ -1,0 +1,1 @@
+$(document).ready(function () { $('.form-modal-search-select2').select2({ dropdownParent: $(".modal .modal-content"), dropdownAutoWidth: 'true', width: "100%" }); $('.form-modal-select2').select2({ minimumResultsForSearch: -1, dropdownParent: $(".modal .modal-content"), dropdownAutoWidth: 'true', width: "100%" }); });

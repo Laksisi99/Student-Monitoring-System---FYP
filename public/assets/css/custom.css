@@ -1,0 +1,19 @@
+.table-img-container {
+    /* Table Column Text With Image Display Flex */
+    display: flex;
+    &__image {
+        margin: 20px 30px 0 0;
+        width: 200px;
+        object-fit: contain;
+        align-self: flex-start;
+    }
+
+    &__text {
+        flex: 1 1 auto;
+    }
+}
+.form-group.required2 .form-label::after {
+    content: "*";
+    color: red;
+    font-size: 15px;
+}
