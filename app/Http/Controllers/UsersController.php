@@ -169,9 +169,10 @@ class UsersController extends Controller
                 ->groupBy('courses.id', 'courses.code', 'courses.name', 'courses.number_of_assessment', 'courses.syllabus', 'assessments.semester')
                 ->get();
 
+
             if ($results->count() > 0) {
 
-                $courseTypes = ['software_engineering', 'cyber_security', 'data_science', 'cloud_computing'];
+                $courseTypes = ['software_engineering', 'cyber_security', 'data_science', 'cloud_computer'];
                 $degreePredictions = [];
 
 
@@ -187,8 +188,9 @@ class UsersController extends Controller
 
                     $totalAssessments = $result->number_of_assessment;
 
-                    $completedAssessments = $result->count_assessments;
 
+
+                    $completedAssessments = $result->count_assessments;
                     $completionPercentage = ($completedAssessments / $totalAssessments) * 100;
 
                     $userResult = intval($result->course_result);
@@ -257,7 +259,7 @@ class UsersController extends Controller
                         $cyber_security = $percentage;
                     } elseif ($type == 'data_science') {
                         $data_science = $percentage;
-                    } elseif ($type == 'cloud_computing') {
+                    } elseif ($type == 'cloud_computer') {
                         $cloud_computing = $percentage;
                     }
                 }
