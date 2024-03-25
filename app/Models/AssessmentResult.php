@@ -49,25 +49,25 @@ class AssessmentResult extends Model
     public static function predictionLabel($label)
     {
         if ($label == 1) {
-            return 'Please Work Hard';
+            return 'You are in Danger ! Please Work Hard 🚨🚨🚨';
         } elseif ($label == 2) {
-            return 'Please Work Hard';
+            return 'Do not continue this progress. You will fail ! Please Work Hard 🚨🚨';
         } elseif ($label == 3) {
-            return 'Please Work Hard';
+            return 'Not so impressive ! Please Work Hard 🚨';
         } elseif ($label == 4) {
-            return 'Need Improve';
+            return 'Need to work hard to achieve best results ⚠️';
         } elseif ($label == 5) {
-            return 'Need Improve';
+            return 'Not Bad, But Need Improve 👍';
         } elseif ($label == 6) {
-            return 'Not Bad, But Need Improve';
+            return 'Out of Danger , But you can do more 👍👍';
         } elseif ($label == 7) {
-            return 'Good';
+            return 'Good 👍👍👍';
         } elseif ($label == 8) {
-            return 'Good Job, Continue';
+            return 'Good Job, Continue 👍😃';
         } elseif ($label == 9) {
-            return 'Brov!';
+            return 'Impressive, Continue 🤜🤛';
         } elseif ($label == 10) {
-            return 'Good Job!';
+            return 'Excellent! Keep it up ✌️';
         }
     }
 }
