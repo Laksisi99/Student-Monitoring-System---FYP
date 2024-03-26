@@ -199,6 +199,7 @@ class AssessmentController extends Controller
         try {
             $assessment = Assessment::findOrFail($id);
             $assessment->delete();
+            AssessmentResult::where('assessment_id', $id)->delete();
             return response()->json([
                 'success' => true,
                 'message' => 'Deleted Successfully.'

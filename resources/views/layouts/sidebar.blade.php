@@ -10,6 +10,7 @@
                 </ul>
             </li>
             @if (!auth()->user()->hasRole('student'))
+                @if (!auth()->user()->hasRole('lecturer'))
                 <li><a class="has-arrow " href="javascript:void(0);" aria-expanded="false">
                         <i class="material-symbols-outlined">school</i>
                         <span class="nav-text">Student</span>
@@ -29,7 +30,7 @@
                         <li><a href="{{ route('users.create', ['type' => 'lectures']) }}">Add New Lectures</a></li>
                     </ul>
                 </li>
-                @if (!auth()->user()->hasRole('lecturer'))
+
                 <li><a class="has-arrow " href="javascript:void(0);" aria-expanded="false">
                         <i class="material-symbols-outlined">groups</i>
                         <span class="nav-text">Staff</span>
@@ -54,7 +55,6 @@
                         <li><a href="{{ route('users.create', ['type' => 'admins']) }}">Add New Admins</a></li>
                     </ul>
                 </li>
-                @endif
 
                 <li><a class="has-arrow " href="javascript:void(0);" aria-expanded="false">
                         <i class="material-symbols-outlined">library_books</i>
@@ -65,7 +65,7 @@
                         <li><a href="{{ route('courses.create') }}">Add New Courses</a></li>
                     </ul>
                 </li>
-
+                @endif
                 <li><a class="has-arrow " href="javascript:void(0);" aria-expanded="false">
                         <i class="material-symbols-outlined">library_books</i>
                         <span class="nav-text">Assessments</span>
@@ -99,7 +99,7 @@
             @endif
         </ul>
         <div class="copyright">
-            <p class="fs-12">BY : SLTC @ SMS </p>
+            <p class="fs-12">BY : SLTC - SMS</p>
         </div>
     </div>
 </div>

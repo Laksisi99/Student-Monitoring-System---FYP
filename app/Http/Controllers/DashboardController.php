@@ -22,8 +22,10 @@ class DashboardController extends Controller
     {
         if (auth()->user()->hasRole('student')) {
             return redirect()->route('users.view', ['id' => auth()->user()->id, 'type' => 'student']);
+        } elseif (auth()->user()->hasRole('lecturer')) {
+            return redirect()->route('users.view', ['id' => auth()->user()->id, 'type' => 'lecturer']);
         }
-        
+
         $admin_count = User::role('admin')->count();
         $student_count = User::role('student')->count();
         $staff_count = User::role(['academic_staff', 'non_academic_staff'])->count();

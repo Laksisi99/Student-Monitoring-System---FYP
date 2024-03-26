@@ -1,5 +1,5 @@
 <div class="footer out-footer style-2">
     <div class="copyright">
-        <p>Copyright © SLTC Research University - 2024 IT </p>
+        <p>Copyright © SMS Developed by SLTC IT - 2024</p>
     </div>
 </div>
