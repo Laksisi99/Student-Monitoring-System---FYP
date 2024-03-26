@@ -17,7 +17,7 @@
                                         <tr>
                                             <th>Course Code</th>
                                             <th>Course Name</th>
-                                            <th>Grade</th>
+                                            <th>Mark</th>
                                             <th>Type</th>
                                             <th>Semester</th>
                                         </tr>
